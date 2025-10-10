@@ -78,6 +78,9 @@ New list
 -  task 2
 -  task 3
 
+  ![WhatsApp Image 2025-10-09 at 3 07 43 PM](https://github.com/user-attachments/assets/59ba771b-68cf-4a48-800a-c3dc52d6c67b)
+
+
 <footer>
 
 <!--
